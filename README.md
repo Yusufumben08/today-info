@@ -20,6 +20,7 @@
 
 1. Download the latest github release
 2. Extract it somewhere
-3. in that directory, run "./todays.sh --install" (optional but recommended)
-4. Get an API key from ai.hackclub.com, and run "todays --setkey <api_key>" or "./todays.sh --setkey <api_key>" if you didnt install
-5. Done! Now run "(./)todays(.sh) --help" to see all commands!
+3. in that directory, run "chmod +x todays.sh"
+4. in that directory, run "./todays.sh --install" (optional but recommended)
+5. Get an API key from ai.hackclub.com, and run "todays --setkey <api_key>" or "./todays.sh --setkey <api_key>" if you didnt install
+6. Done! Now run "(./)todays(.sh) --help" to see all commands!
