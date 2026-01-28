@@ -38,10 +38,10 @@ if [ $# -eq 0 ]; then
     exit 1
 fi
 
-if [[ "$1" == "-help" ]]; then
+if [[ "$1" == "--help" ]]; then
     echo "Usage: todays [option]"
     echo "Options:"
-    echo "  holiday                 - Fetch today's holiday for the specified country (Gets location from IP by default)"
+    echo "  holiday                 - Fetch any special day (holiday, observance, event) for today"
     echo "  date                    - Display today's date"
     echo "  objective               - Suggest a random daily objective"
     echo "  weather                 - Show today's weather (might lag or fail sometimes, the api seems to randomly not respond)"
@@ -50,7 +50,7 @@ if [[ "$1" == "-help" ]]; then
     echo "  fact                    - Share an interesting fact about today"
     echo "  --install               - Install the script to /usr/local/bin for global access"
     echo "  --uninstall             - Uninstall the script from /usr/local/bin"
-    echo "  --setkey [API_KEY]     - Set your custom API key for AI requests"
+    echo "  --setkey [API_KEY]     - Set your Hack club AI API key for AI requests"
     exit 0
 elif [ "$1" == "--install" ]; then
     sudo cp todays.sh /usr/local/bin/todays
